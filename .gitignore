@@ -1,0 +1,11 @@
+# 참고용 외부 저장소
+.tmp/
+
+# macOS
+.DS_Store
+
+# 로컬 세션 기록으로 향하는 심볼릭 링크 (기기 고유 절대경로)
+.claude/histories
+
+# 작업자 실행 기록
+.delegate-runs/
